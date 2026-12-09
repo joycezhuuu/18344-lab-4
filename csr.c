@@ -141,7 +141,7 @@ void CSR_out(char *out, unsigned long num_edges, csr_t *csr_data){
   /*Map big empty file into memory*/
   char *csr = 
     mmap(NULL, outsize, 
-          PROT_READ | PROT_WRITE | PROT_EXEC, MAP_SHARED, outfd, 0);
+          PROT_READ | PROT_WRITE, MAP_SHARED, outfd, 0);
 
   if( csr == MAP_FAILED ){
     fprintf(stderr,"%s\n",strerror(errno));
@@ -161,7 +161,7 @@ void CSR_out(char *out, unsigned long num_edges, csr_t *csr_data){
 
   /*Copy neighs from memory to file*/
   memcpy(tmp + MAX_VTX, CSR_neigh_array, 
-         (num_edges+1) * sizeof(vertex_t));
+         (num_edges) * sizeof(vertex_t));
 
   
   /*Sync to flush data*/

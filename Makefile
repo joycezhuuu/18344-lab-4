@@ -13,8 +13,8 @@ all: $(TARGETS)
 .c.o:
 	$(CC) $(CFLAGS) $(INCLUDES) -c $<  -o $@
 
-el2csr: $(OBJS) el2csr.c
-	$(CC) $(CFLAGS)	$(INCLUDES) -o el2csr el2csr.c $(OBJS) $(LFLAGS) $(LIBS)
+el2csr: $(OBJS) pb.o el2csr.c
+	$(CC) $(CFLAGS)	$(INCLUDES) -o el2csr el2csr.c $(OBJS) pb.o $(LFLAGS) $(LIBS)
 
 csr2el: $(OBJS) csr2el.c
 	$(CC) $(CFLAGS)	$(INCLUDES) -o csr2el csr2el.c $(OBJS) $(LFLAGS) $(LIBS)
