@@ -302,3 +302,13 @@ void CSR_EL_out(csr_t *csr, char *fname, unsigned long num_vertex, unsigned long
 
 }
 
+__attribute__((noinline))
+void lab4_roi_begin(void) {
+    __asm__ volatile("nop" ::: "memory");
+}
+
+__attribute__((noinline))
+void lab4_roi_end(void) {
+    __asm__ volatile("nop\n\tnop" ::: "memory");
+}
+

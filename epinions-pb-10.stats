@@ -1,0 +1,26 @@
+[L1]
+Set bits (s): 6
+Associativity (E): 8
+Block bits (b): 6
+Line size (B): 64
+Cache size (KB): 32
+Policy: lru
+Total Accesses: 21102609
+Hits: 20183459
+Misses: 919150
+Hit Rate: 0.956444
+Miss Rate: 0.0435562
+[L2]
+Set bits (s): 7
+Associativity (E): 4
+Block bits (b): 6
+Line size (B): 64
+Cache size (KB): 32
+Policy: lru
+Total Accesses: 1243035
+Hits: 12765
+Misses: 1230270
+Hit Rate: 0.0102692
+Miss Rate (local): 0.989731
+[Overall]
+Global Miss Rate (L2 misses / all accesses): 0.0582994

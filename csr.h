@@ -37,4 +37,6 @@ void *CSR_EL_neigh_pop(el_t*,csr_t*);
 void CSR_out(char *,unsigned long,csr_t *);
 void CSR_EL_out(csr_t *,char *,unsigned long, unsigned long, int fdebug);
 csr_t * CSR_in(char *,unsigned long *, unsigned long *);
+void lab4_roi_begin(void);
+void lab4_roi_end(void);
 #endif
